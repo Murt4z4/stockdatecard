@@ -38,11 +38,7 @@ export function Landing() {
                     cta: 'get_started'
                   })
                   }>
-                  
-                  <Link to="/signup">
-                    Get started
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
+                  <Link to="/signup">{'Get started'}<ArrowRight className="h-4 w-4 shrink-0" aria-hidden /></Link>
                 </Button>
                 <Button size="lg" variant="outline" asChild>
                   <Link to="/login">I have an account</Link>

@@ -66,10 +66,7 @@ export function AppHeader() {
               <Link to="/login">Log in</Link>
             </Button>
             <Button size="sm" asChild>
-              <Link to="/signup">
-                <UserIcon className="h-4 w-4" />
-                Sign up
-              </Link>
+              <Link to="/signup"><UserIcon className="h-4 w-4 shrink-0" aria-hidden />{'Sign up'}</Link>
             </Button>
           </nav>
         }
